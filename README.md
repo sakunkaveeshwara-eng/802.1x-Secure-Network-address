@@ -92,8 +92,7 @@ else {
 | Full chain through hostapd on SW01: gina | VLAN 30 |
 | Full chain through hostapd on SW01: alice | Authorized (VLAN value: add log line) |
 
-Screenshots (add yours to `/screenshots`):
-
+Screenshots
 - `screenshots/ad-users-groups.png`
 - `screenshots/ldapsearch-memberof.png`
 - `screenshots/radtest-accept-reject.png`
